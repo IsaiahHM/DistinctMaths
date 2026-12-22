@@ -29,6 +29,7 @@ const CURRICULUM_CONFIG = {
 
 const state = {
   sessionId: null,
+  originalDocxBase64: null,
   doc: null,
   activeView: "editor",
   curriculum: localStorage.getItem("md_curriculum") || "nz",
@@ -204,6 +205,7 @@ function bindUploadEvents() {
       showUploadError("Please paste your numbered math questions first.");
       return;
     }
+    state.originalDocxBase64 = null;
     await submitUpload({ raw_text: rawText, title });
   });
 
@@ -231,6 +233,7 @@ function bindUploadEvents() {
         });
         const data = await resp.json();
         if (!resp.ok) throw new Error(data.error || "Failed to load sample");
+        state.originalDocxBase64 = data.original_docx_base64 || null;
         loadDocumentIntoWorkspace(data);
       } catch (err) {
         showUploadError(err.message);
@@ -253,6 +256,7 @@ function handleDocxFile(file) {
   const reader = new FileReader();
   reader.onload = async () => {
     const base64 = reader.result.split(",")[1];
+    state.originalDocxBase64 = base64;
     await submitUpload({ filename: file.name, file_base64: base64 });
   };
   reader.readAsDataURL(file);
@@ -804,6 +808,7 @@ async function downloadVersion(versionType, btn) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         session_id: state.sessionId,
+        original_docx_base64: state.originalDocxBase64,
         version_type: versionType,
         curriculum: state.curriculum,
         doc_meta: {
