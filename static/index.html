@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DistinctMaths</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" id="brandHomeBtn" title="Back to Curriculum Home" style="cursor:pointer;">DM</div>
+        <div class="brand-text">
+          <h1>DistinctMaths</h1>
+          <button type="button" id="topChangeCurrBtn" class="top-back-link hidden">← Change Curriculum</button>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="activeCurriculumPill" class="pill pill-plum hidden">NZ Curriculum</span>
+        <span id="engineStatusPill" class="pill pill-muted">Engine: Built-in Offline</span>
+        <button id="openSyllabusBtn" class="btn btn-ghost">Syllabus Reference</button>
+        <button id="openSettingsBtn" class="btn btn-outline">AI Settings</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Home Page: Curriculum Choice -->
+    <section id="homeSection" class="home-section">
+      <div class="home-hero">
+        <h2>Choose Your Curriculum</h2>
+        <p class="muted">Select the syllabus you are teaching to align adjustments, scaffolding, and difficulty changes.</p>
+      </div>
+      <div class="curriculum-grid">
+        <button type="button" class="curriculum-card" data-curr="nz">
+          <div class="curr-card-badge">NZ</div>
+          <h3>NZ Curriculum</h3>
+          <p class="curr-card-desc">Te Mātaiaho — Mathematics &amp; Statistics (Years 9–13)</p>
+          <span class="curr-card-cta">Continue with NZ Curriculum →</span>
+        </button>
+
+        <button type="button" class="curriculum-card" data-curr="nsw">
+          <div class="curr-card-badge curr-badge-nsw">NSW</div>
+          <h3>AUS – NSW</h3>
+          <p class="curr-card-desc">NESA Mathematics K–10 (2022) — Stages 4 &amp; 5 (Years 7–10)</p>
+          <span class="curr-card-cta">Continue with AUS – NSW →</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Upload & Input Card -->
+    <section id="uploadSection" class="card upload-card hidden">
+      <div class="card-header">
+        <div>
+          <h2>Upload a Maths Test or Worksheet</h2>
+          <p class="muted">Upload a Word (<code>.docx</code>) document to preserve your original formatting and exact question order, or paste questions directly.</p>
+        </div>
+        <div class="year-picker">
+          <label for="yearSelect">Curriculum Year Level</label>
+          <select id="yearSelect">
+            <option value="Auto">Auto-detect (Years 9–13)</option>
+            <option value="Year 9">Year 9 (Phase 4)</option>
+            <option value="Year 10">Year 10 (Phase 4)</option>
+            <option value="Year 11">Year 11 (Phase 5)</option>
+            <option value="Year 12">Year 12 (Phase 5)</option>
+            <option value="Year 13">Year 13 (Phase 5)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="input-mode-tabs">
+        <button class="mode-tab active" data-mode="docx">Upload Word (.docx)</button>
+        <button class="mode-tab" data-mode="text">Paste Questions</button>
+      </div>
+
+      <div id="docxModePanel" class="mode-panel">
+        <div id="dropzone" class="dropzone">
+          <input type="file" id="fileInput" accept=".docx" hidden />
+          <div class="dropzone-icon">📄</div>
+          <div class="dropzone-title">Drop your Word (<code>.docx</code>) test or worksheet here</div>
+          <div class="dropzone-sub">or <button type="button" id="browseBtn" class="link-btn">browse from your computer</button></div>
+          <div id="selectedFileName" class="selected-file hidden"></div>
+        </div>
+      </div>
+
+      <div id="textModePanel" class="mode-panel hidden">
+        <div class="field-row">
+          <label for="pasteTitle">Worksheet / Test Title</label>
+          <input type="text" id="pasteTitle" placeholder="e.g., Year 10 Algebra & Measurement Assessment" />
+        </div>
+        <div class="field-row">
+          <label for="pasteText">Numbered Questions (1., 2., 3. ...)</label>
+          <textarea id="pasteText" rows="7" placeholder="1. Expand and simplify 3(2x - 5) + 4(x + 2).&#10;2. Solve 5x - 7 = 2x + 11.&#10;3. A right-angled triangle has shorter sides 6 cm and 8 cm. Find the hypotenuse."></textarea>
+        </div>
+        <button id="analyzeTextBtn" class="btn btn-primary">Analyse &amp; Generate Versions</button>
+      </div>
+
+      <div class="sample-bar">
+        <span class="muted">Want to try it right away?</span>
+        <button class="btn btn-soft sample-btn" data-sample="year10" data-curr="nz">Load Sample NZ Year 10 Test (.docx)</button>
+        <button class="btn btn-soft sample-btn" data-sample="year11" data-curr="nz">Load Sample NZ Year 11 Test (.docx)</button>
+        <button class="btn btn-soft sample-btn" data-sample="nsw_stage5" data-curr="nsw">Load Sample NSW Stage 5 Test (.docx)</button>
+      </div>
+
+      <div id="uploadError" class="alert alert-error hidden"></div>
+      <div id="uploadLoading" class="loading-bar hidden">
+        <div class="spinner"></div>
+        <span id="loadingText">Recognising questions, matching Te Mātaiaho syllabus topics, and generating Adjusted &amp; Scaffolded versions...</span>
+      </div>
+    </section>
+
+    <!-- Workspace (shown after upload) -->
+    <section id="workspaceSection" class="hidden">
+      <!-- Document Overview & Download Bar -->
+      <div class="card summary-card">
+        <div class="summary-top">
+          <div>
+            <h2 id="docTitle" class="doc-title">Mathematics Assessment</h2>
+          </div>
+          <div class="summary-actions">
+            <button id="newUploadBtn" class="btn btn-outline">Upload Another</button>
+          </div>
+        </div>
+
+        <div id="engineWarningBanner" class="alert alert-warn hidden"></div>
+        <div id="offlineNoticeBanner" class="offline-notice hidden">
+          <span><strong>Offline engine active</strong> — add a Gemini API key for richer AI rewriting of complex word problems and harder extensions.</span>
+          <button type="button" id="offlineOpenSettingsBtn" class="btn btn-xs btn-outline">Connect Gemini API</button>
+        </div>
+
+        <div class="download-strip">
+          <div class="download-strip-left">
+            <strong>Download Ready-to-Print Word (.docx) Versions</strong>
+          </div>
+          <div class="download-buttons">
+            <button class="btn btn-teal download-btn" data-version="adjusted">⬇ Adjusted (.docx)</button>
+            <button class="btn btn-blue download-btn" data-version="scaffolded">⬇ Scaffolded (.docx)</button>
+            <button class="btn btn-plum download-btn" data-version="custom">⬇ Selected Mix / Custom (.docx)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- View Switcher -->
+      <div class="view-tabs">
+        <button class="view-tab active" data-view="editor">Question Editor &amp; Difficulty Controls</button>
+        <button class="view-tab" data-view="adjusted">Preview: Adjusted Form</button>
+        <button class="view-tab" data-view="scaffolded">Preview: Scaffolded Form</button>
+        <button class="view-tab" data-view="custom">Preview: Selected Mix / Custom</button>
+      </div>
+
+      <!-- Bulk Difficulty, Tick Presets & Scaffold Style Bar -->
+      <div id="bulkBar" class="bulk-bar">
+        <div class="bulk-group">
+          <span>Quick tick form:</span>
+          <button id="allAdjustedBtn" class="btn btn-xs btn-teal">✓ All Adjusted</button>
+          <button id="allScaffoldedBtn" class="btn btn-xs btn-blue">✓ All Scaffolded</button>
+        </div>
+        <div class="bulk-group">
+          <span>Custom difficulty:</span>
+          <button class="btn btn-xs btn-outline bulk-diff-btn" data-diff="easier">All Easier</button>
+          <button class="btn btn-xs btn-outline bulk-diff-btn" data-diff="original">Reset All</button>
+          <button class="btn btn-xs btn-outline bulk-diff-btn" data-diff="harder">All Harder</button>
+        </div>
+        <div class="bulk-group">
+          <span>Scaffold style:</span>
+          <button class="btn btn-xs btn-outline bulk-scaffold-btn" data-mode="formula">All Formula Only</button>
+          <button class="btn btn-xs btn-outline bulk-scaffold-btn" data-mode="steps">All Step-by-Step</button>
+        </div>
+      </div>
+
+      <!-- Question Jump Bar (one button per question) -->
+      <div id="questionNavBar" class="question-nav-bar"></div>
+
+      <!-- Editor View -->
+      <div id="editorView" class="question-list"></div>
+
+      <!-- Document Preview View -->
+      <div id="previewView" class="preview-sheet hidden"></div>
+    </section>
+  </main>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>AI Engine Settings (Gemini API)</h3>
+        <button class="icon-btn close-modal" data-close="settingsModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted">Paste your Google Gemini API key for rich, syllabus-aligned mathematical rewriting and custom difficulty generation. Without a key, the app automatically uses its built-in offline math engine.</p>
+        <div class="field-row">
+          <label for="apiKeyInput">Gemini API Key</label>
+          <input type="password" id="apiKeyInput" placeholder="AIza..." autocomplete="off" />
+          <small class="muted">Stored only in your local browser (<code>localStorage</code>) and sent directly to Google's Gemini API when generating questions.</small>
+        </div>
+        <div class="field-row">
+          <label for="modelSelect">Gemini Model</label>
+          <select id="modelSelect">
+            <option value="gemini-2.5-flash">gemini-2.5-flash (Recommended — fast &amp; accurate)</option>
+            <option value="gemini-2.5-pro">gemini-2.5-pro (Deeper reasoning for Year 12–13)</option>
+            <option value="gemini-2.0-flash">gemini-2.0-flash</option>
+          </select>
+        </div>
+        <div id="keyTestResult" class="alert hidden"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="testKeyBtn" class="btn btn-outline">Test Connection</button>
+        <button id="saveSettingsBtn" class="btn btn-primary">Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Syllabus Reference Modal -->
+  <div id="syllabusModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content modal-wide">
+      <div class="modal-header">
+        <h3 id="syllabusModalTitle">Syllabus Reference</h3>
+        <button class="icon-btn close-modal" data-close="syllabusModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="syllabus-filters">
+          <select id="syllabusYearFilter">
+            <option value="All">All Years (9–13)</option>
+            <option value="Year 9">Year 9</option>
+            <option value="Year 10">Year 10</option>
+            <option value="Year 11">Year 11</option>
+            <option value="Year 12">Year 12</option>
+            <option value="Year 13">Year 13</option>
+          </select>
+          <input type="text" id="syllabusSearch" placeholder="Search topics, strands, or keywords (e.g. Pythagoras, quadratic, GST)..." />
+        </div>
+        <div id="syllabusList" class="syllabus-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

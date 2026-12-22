@@ -1,0 +1,469 @@
+{
+  "curriculum_name": "Te Mātaiaho — The New Zealand Curriculum: Mathematics and Statistics Years 9–13 (Draft, January 2025)",
+  "pedagogical_principles": {
+    "adjusted_guidance": [
+      "Reduce cognitive load by removing unnecessary contextual clutter and laying out information cleanly.",
+      "Keep students working on the SAME year-level curriculum objective using accelerative approaches rather than dropping to a different topic.",
+      "Use friendlier rational numbers or smaller coefficients while preserving the exact mathematical structure and syllabus skill.",
+      "Use clear, concise mathematical language aligned with the Te Mātaiaho phase vocabulary."
+    ],
+    "scaffolded_guidance": [
+      "Break multi-step problems into clearly sequenced, manageable steps (Explicit Teaching, p. 21 & p. 30).",
+      "Provide a brief reminder of prior knowledge, relevant formula, or worked micro-example before asking the student to apply it.",
+      "Include structured working prompts (e.g., Step 1: Identify what you know, Step 2: Set up the equation/rule, Step 3: Calculate and check reasonableness).",
+      "Highlight key Te Mātaiaho vocabulary terms and visual/representation cues (diagrams, tables, number lines, flowcharts)."
+    ]
+  },
+  "understand_big_ideas": [
+    "Patterns and variation | Ngā ia auau me ngā rerekētanga",
+    "Logic and reasoning | Te whakaaro arorau me te whakaaroaro",
+    "Visualisation and application | Te whakakite me te whakatinana"
+  ],
+  "do_processes": [
+    "Investigating situations | Te tūhura pūāhua",
+    "Representing situations | Te whakaata pūāhua",
+    "Connecting situations | Te tūhono pūāhua",
+    "Generalising findings | Te whakatauwhānui i ngā kitenga",
+    "Explaining and justifying findings | Te whakamārama me te parahau i ngā kitenga"
+  ],
+  "topics": [
+    {
+      "id": "y9-num-struct",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Number",
+      "sub_strand": "Number structure",
+      "statements": [
+        "Record, compare, and order whole and decimal numbers using scientific notation (e.g., 3.14 × 10^3)",
+        "Identify special properties of numbers, including cube roots of cube numbers up to 1,000"
+      ],
+      "teaching_considerations": "Demonstrate scientific notation where the coefficient is between 1 and 10 and powers of ten are integer exponents. Explain the relationship between base, power, and root.",
+      "keywords": ["scientific notation", "standard form", "cube root", "cube number", "power of 10", "base", "exponent", "order numbers"],
+      "vocabulary": ["scientific notation", "cube root"]
+    },
+    {
+      "id": "y9-num-ops",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Number",
+      "sub_strand": "Operations",
+      "statements": [
+        "Use rounding and estimation to predict results and to check the reasonableness of calculations",
+        "Round to the degree of precision required for the context",
+        "Express remainders as fractions or decimals, depending on the context",
+        "Evaluate expressions with positive whole number exponents, using the order of operations",
+        "Add and subtract integers, multiply integers using repeated addition or subtraction, and divide integers by reversing a multiplication"
+      ],
+      "teaching_considerations": "Use GEMA (grouped, exponents, multiplicative, additive) for order of operations. Represent integer operations on number lines and connect to practical contexts like temperature or sea level.",
+      "keywords": ["rounding", "estimation", "remainder", "order of operations", "bedmas", "gema", "exponent", "integer", "negative number", "evaluate"],
+      "vocabulary": ["rational number"]
+    },
+    {
+      "id": "y9-num-rat",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Number",
+      "sub_strand": "Rational numbers",
+      "statements": [
+        "Identify, read, write, represent, compare, order, and convert between fractions, decimals, and percentages",
+        "Find equivalent fractions, simplify fractions, and convert between improper fractions and mixed numbers",
+        "Find a fraction or percentage of a number, and increase or decrease a number by a fraction or percentage",
+        "Find the whole amount, given a fraction or percentage (e.g., 20% of an amount is 30, what is the original amount?)",
+        "Divide fractions by whole numbers, and add, subtract, and multiply fractions",
+        "Divide decimals by whole numbers, and add, subtract, and multiply decimals",
+        "Use ratios to share in unequal proportions, and find equivalent ratios and rates by scaling up or down"
+      ],
+      "teaching_considerations": "Use number lines, bar models, and flow diagrams. Demonstrate single decimal multipliers for percentage increases/decreases. Connect ratios to fractions.",
+      "keywords": ["fraction", "decimal", "percentage", "equivalent", "simplify", "improper", "mixed number", "increase", "decrease", "original amount", "ratio", "proportion", "rate"],
+      "vocabulary": ["original amount"]
+    },
+    {
+      "id": "y9-num-fin",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Number",
+      "sub_strand": "Financial mathematics",
+      "statements": [
+        "Calculate profit, loss, and discounts as absolute quantities relative to an original amount",
+        "Calculate simple interest and GST on dollar amounts (e.g., Find 15% GST on $432)"
+      ],
+      "teaching_considerations": "Connect to decimal and percentage operations. Investigate rounding in cash vs electronic transactions, budgeting, and simple interest.",
+      "keywords": ["profit", "loss", "discount", "gst", "simple interest", "dollar", "cost", "price", "budget", "savings"],
+      "vocabulary": ["GST", "loss", "profit", "simple interest"]
+    },
+    {
+      "id": "y9-alg-eq",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Algebra",
+      "sub_strand": "Equations and relationships",
+      "statements": [
+        "Simplify, expand, and factorise algebraic expressions involving sums, products, differences, and positive integer powers",
+        "Form and solve linear equations with rational number solutions and linear inequalities with positive coefficients",
+        "Find the value of an expression or formula given the values of its variables, and rearrange simple formulae",
+        "Create, interpret, graph, and express linear relationships in the form y = mx + c, where m is the gradient and c is the y-intercept",
+        "Recognise relationships between elements in a non-linear pattern, write an equation for the rule (e.g., y = x^2 + c), and make conjectures"
+      ],
+      "teaching_considerations": "Use algebra tiles, array models, and expansion tables. Demonstrate algorithms for solving equations and connect linear equations y = mx + c to graphs and tables.",
+      "keywords": ["simplify", "expand", "factorise", "linear equation", "inequality", "solve", "substitute", "formula", "rearrange", "gradient", "slope", "y-intercept", "y = mx + c", "pattern", "algebra"],
+      "vocabulary": ["exponential", "factorise", "form", "gradient", "slope", "intercept", "linear equation", "rate of change"]
+    },
+    {
+      "id": "y9-alg-algo",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Algebra",
+      "sub_strand": "Algorithmic thinking",
+      "statements": [
+        "Test and improve algorithms that use sequence (determining the order of steps), selection (choosing steps), and iteration (repeating steps)"
+      ],
+      "teaching_considerations": "Use spreadsheet formulas and simple step-by-step logic to model practical situations.",
+      "keywords": ["algorithm", "sequence", "selection", "iteration", "flowchart", "spreadsheet", "loop"],
+      "vocabulary": ["iteration", "selection"]
+    },
+    {
+      "id": "y9-meas-meas",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Measurement",
+      "sub_strand": "Measuring",
+      "statements": [
+        "Estimate, calculate, convert, and accurately represent measurements using significant figures",
+        "Select and use appropriate measurement units for a given context, converting between metric units using appropriate prefixes",
+        "Use Pythagoras' theorem to find the length of an unknown side in a right-angled triangle from a given diagram",
+        "Find speed, distance, and time, given any two of the measurements and recognising that distance over time is a derived measure",
+        "Reason about duration using different units of time and fractions of units of time, including decimal fractions of milliseconds"
+      ],
+      "teaching_considerations": "Use flow diagrams for metric conversions. Connect Pythagoras' theorem to right-angled triangles and speed = distance / time to algebraic rearrangement.",
+      "keywords": ["significant figures", "metric", "convert", "pythagoras", "right-angled triangle", "hypotenuse", "speed", "distance", "time", "duration", "milliseconds"],
+      "vocabulary": ["derived measure", "significant figure"]
+    },
+    {
+      "id": "y9-meas-pav",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Measurement",
+      "sub_strand": "Perimeter, area, and volume",
+      "statements": [
+        "Find the area of parallelograms, trapeziums, and kites, relating the formulae used to the formula for a rectangle",
+        "Find the circumference and area of circles",
+        "Scale a shape by a factor, and find the perimeter, area, or volume of the scaled shape"
+      ],
+      "teaching_considerations": "Relate area formulae visually to rectangles. Connect circumference and area of circles to radius, diameter, and pi.",
+      "keywords": ["area", "perimeter", "volume", "parallelogram", "trapezium", "kite", "circle", "circumference", "radius", "diameter", "pi", "scale factor"],
+      "vocabulary": ["circumference", "diameter", "radius", "scale factor"]
+    },
+    {
+      "id": "y9-geo-all",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Geometry",
+      "sub_strand": "Shapes, spatial reasoning, and pathways",
+      "statements": [
+        "Identify and describe parts of a circle (chord, diameter, radius, circumference) and how they relate",
+        "Reason about unknown angles in situations involving intersecting lines, parallel lines, and transversals",
+        "Represent and construct 3D shapes, including rectangular and triangular prisms, from nets, plan views, and isometric drawings",
+        "Transform 2D shapes in the XY plane by translation, reflection across a mirror line, and rotation by multiples of 90 degrees",
+        "Use map scales and compass directions (e.g., N30°W) to interpret and communicate distance and direction"
+      ],
+      "teaching_considerations": "Use geometry rules (corresponding, co-interior, alternate angles) to explain and justify solutions. Use grid paper and nets.",
+      "keywords": ["angle", "parallel", "transversal", "alternate", "co-interior", "corresponding", "intersecting", "net", "isometric", "plan view", "translation", "reflection", "rotation", "compass", "bearing", "map scale", "chord"],
+      "vocabulary": ["alternate", "co-interior", "corresponding angles", "centre of rotation", "chord", "intersect", "isometric", "transversal"]
+    },
+    {
+      "id": "y9-stat-all",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Statistics",
+      "sub_strand": "Statistical enquiry cycle (PPDAC) and literacy",
+      "statements": [
+        "Pose investigative questions about groups of interest and make conjectures using multivariate datasets",
+        "Plan data collection, check validity, create data dictionaries, and consider ethical practices",
+        "Create multiple data visualisations (dot plots, bar graphs, box plots, histograms, scatter plots, time-series) and describe features in context",
+        "Draw an eyeballed line of best fit to predict response variable values",
+        "Communicate findings in context and evaluate others' statistical claims and visualisations"
+      ],
+      "teaching_considerations": "Support students to describe distributions using mean, median, mode, IQR, range, shape, clusters, and outliers in context.",
+      "keywords": ["ppdac", "dot plot", "box plot", "histogram", "scatter plot", "time-series", "mean", "median", "mode", "interquartile", "iqr", "range", "outlier", "line of best fit", "statistical", "dataset", "misleading graph"],
+      "vocabulary": ["decision tree", "explanatory variable", "line of best fit", "metadata", "observational study", "response variable", "variability"]
+    },
+    {
+      "id": "y9-prob-all",
+      "year": "Year 9",
+      "phase": "Phase 4",
+      "strand": "Probability",
+      "sub_strand": "Probability investigations and critical thinking",
+      "statements": [
+        "Plan and conduct probability experiments, list sample spaces, construct theoretical models, and find probability estimates",
+        "Compare experimental and theoretical probability distributions and explain differences",
+        "Evaluate the reasonableness of chance-based claims and identify why they might not be valid"
+      ],
+      "teaching_considerations": "Represent outcomes using lists, tables, tree diagrams, and tally charts. Connect experimental estimates with theoretical models.",
+      "keywords": ["probability", "sample space", "outcome", "event", "tree diagram", "experimental", "theoretical", "simulation", "chance", "dice", "coin", "spinner"],
+      "vocabulary": ["simulation"]
+    },
+    {
+      "id": "y10-num-all",
+      "year": "Year 10",
+      "phase": "Phase 4",
+      "strand": "Number",
+      "sub_strand": "Number structure, operations, rational numbers, and financial maths",
+      "statements": [
+        "Record, compare, and order whole and decimal numbers, including negative powers in scientific notation (e.g., 7.35 × 10^-3)",
+        "Evaluate expressions using the order of operations including fractions and exponents",
+        "Add, subtract, multiply, and divide positive and negative numbers, including fractions and decimals",
+        "Calculate the percentage increase or decrease between two numbers (percentage change)",
+        "Find the whole amount, given a fraction or percentage (reverse percentage)",
+        "Compare and use ratios and rates",
+        "Convert NZ dollars into other currencies (and vice versa) and find proportions of costs (e.g., cost of 400 g from price per kg)"
+      ],
+      "teaching_considerations": "Use single decimal multipliers, bar models, and linear equations (e.g., 0.15x = 27) for reverse percentages. Connect currency conversion to rates.",
+      "keywords": ["negative power", "scientific notation", "percentage change", "percentage increase", "percentage decrease", "reverse percentage", "currency", "exchange rate", "cost per kg", "rational"],
+      "vocabulary": ["currency", "percentage change"]
+    },
+    {
+      "id": "y10-alg-all",
+      "year": "Year 10",
+      "phase": "Phase 4",
+      "strand": "Algebra",
+      "sub_strand": "Equations, relationships, and algorithmic thinking",
+      "statements": [
+        "Simplify, expand, and factorise algebraic expressions (including quadratics/double brackets)",
+        "Form and solve linear equations and inequalities with rational number solutions, giving exact and rounded solutions",
+        "Substitute into, rearrange, and simplify expressions or formulae",
+        "Create, interpret, graph, and express linear relationships in more than one form",
+        "Determine the effect on XY graphs of changing a and c in quadratic relationships y = ax^2 or y = x^2 + c",
+        "Design, create, test, and refine algorithms using sequence, selection (logical operators), and iteration"
+      ],
+      "teaching_considerations": "Use expansion tables and visual patterns. Compare gradient-intercept and intercept-intercept graphing methods. Investigate parabolas visually.",
+      "keywords": ["expand", "factorise", "quadratic", "parabola", "linear inequality", "rearrange", "substitute", "y = ax^2", "simultaneous", "linear relationship"],
+      "vocabulary": ["operator", "quadratic equation", "rearrange"]
+    },
+    {
+      "id": "y10-meas-all",
+      "year": "Year 10",
+      "phase": "Phase 4",
+      "strand": "Measurement",
+      "sub_strand": "Measuring, surface area, volume, and scaling",
+      "statements": [
+        "Convert between metric units using prefixes (tera-, giga-, mega-, kilo-, centi-, milli-, micro-, nano-)",
+        "Use Pythagoras' theorem to find the length of an unknown side in a right-angled triangle",
+        "Find speed, distance, and time given any two measurements",
+        "Find the surface area and volume or capacity of prisms and cylinders",
+        "Scale a shape by a factor and determine the scale factor for the scaled shape's area or volume"
+      ],
+      "teaching_considerations": "Connect surface area to 2D nets and volume to cross-sectional area × length. Investigate how linear scale factor k gives area factor k^2 and volume factor k^3.",
+      "keywords": ["surface area", "volume", "capacity", "prism", "cylinder", "scale factor", "pythagoras", "metric prefix", "nano", "micro", "mega", "giga"],
+      "vocabulary": ["surface area"]
+    },
+    {
+      "id": "y10-geo-all",
+      "year": "Year 10",
+      "phase": "Phase 4",
+      "strand": "Geometry",
+      "sub_strand": "Similarity, angles in polygons, and resizing",
+      "statements": [
+        "Use the properties of similarity in 2D shapes, including right-angled triangles, to find unknown lengths and angles",
+        "Reason about unknown angles in situations involving parallel lines, transversals, and interior and exterior angles of polygons",
+        "Transform 2D shapes, including composite shapes, by resizing them by any scale factor"
+      ],
+      "teaching_considerations": "Connect angle rules in polygons to algebra. Use proportional reasoning for similar shapes and centre of enlargement.",
+      "keywords": ["similar", "similarity", "congruent", "polygon", "interior angle", "exterior angle", "enlargement", "resize", "centre of enlargement"],
+      "vocabulary": ["centre of resizing", "enlargement", "similarity", "congruence"]
+    },
+    {
+      "id": "y10-stat-prob",
+      "year": "Year 10",
+      "phase": "Phase 4",
+      "strand": "Statistics & Probability",
+      "sub_strand": "Population inference, PPDAC, and critical thinking in probability",
+      "statements": [
+        "Pose summary or comparison investigative questions about a population and determine sample sizes needed",
+        "Make informal inferences about a population based on visual comparison of box plots ('Making the call Year 10')",
+        "Critique others' statistical findings and claims across all phases of PPDAC",
+        "Recognise issues in assumptions of theoretical probability models and explain misleading probability claims"
+      ],
+      "teaching_considerations": "Use 'Making the call Year 10' decision guide for box plot comparisons. Interrogate sample size and model assumptions.",
+      "keywords": ["population", "random sample", "informal inference", "box plot", "making the call", "assumption", "limitation", "misleading"],
+      "vocabulary": ["assumption", "limitation"]
+    },
+    {
+      "id": "y11-num",
+      "year": "Year 11",
+      "phase": "Phase 5",
+      "strand": "Number",
+      "sub_strand": "Number properties, rational operations, rates, and compound interest",
+      "statements": [
+        "Recognise and use properties of natural numbers, integers, primes, rational, irrational numbers, and reciprocals",
+        "Calculate with numbers in scientific notation",
+        "Perform operations on positive and negative rational numbers including integer powers and roots",
+        "Apply rates and ratios using proportional and inverse proportional reasoning",
+        "Perform operations with percentages using a single multiplier",
+        "Calculate compound interest over a fixed time (compounding annually, quarterly, monthly, or daily)"
+      ],
+      "teaching_considerations": "Explore common misconceptions (e.g., increasing then decreasing by the same percentage). Investigate compound interest on loans and investments.",
+      "keywords": ["compound interest", "irrational", "reciprocal", "inverse proportion", "multiplier", "scientific notation", "compounding"],
+      "vocabulary": ["compound interest", "irrational number"]
+    },
+    {
+      "id": "y11-alg",
+      "year": "Year 11",
+      "phase": "Phase 5",
+      "strand": "Algebra",
+      "sub_strand": "Algebraic manipulation, simultaneous equations, quadratics, and exponentials",
+      "statements": [
+        "Find solutions that maximise or minimise a quantity while meeting constraints using lists, tables, and graphs",
+        "Operate on numeric and algebraic expressions with integer exponents, applying exponent rules",
+        "Add, subtract, multiply, and divide algebraic fractions with numeric denominators",
+        "Simplify, expand, and factorise algebraic expressions; substitute into and rearrange formulae",
+        "Form and solve linear equations, inequalities, and pairs of simultaneous linear equations in two variables",
+        "Recognise linear or quadratic patterns and write the equation rule",
+        "Form and solve quadratic equations (using factorising and zero product property)",
+        "Graph and interpret key features of quadratic and exponential functions with positive integer base"
+      ],
+      "teaching_considerations": "Explain the zero product property and link roots of quadratic equations to x-intercepts of parabolas. Address index law misconceptions.",
+      "keywords": ["simultaneous equations", "quadratic equation", "zero product", "index laws", "exponent rules", "algebraic fraction", "exponential growth", "exponential decay", "maximise", "minimise", "optimise", "parabola"],
+      "vocabulary": ["exponential growth", "decay", "function", "maximise", "minimise", "optimise", "simultaneous equations"]
+    },
+    {
+      "id": "y11-mg",
+      "year": "Year 11",
+      "phase": "Phase 5",
+      "strand": "Measurement and Geometry",
+      "sub_strand": "Limits of accuracy, Pythagoras & Trigonometry (2D/3D), 3D surface area/volume, transformations",
+      "statements": [
+        "Connect significant figures and limits of accuracy with measurements",
+        "Convert between metric units for volume, capacity, mass, and derived units",
+        "Use and apply Pythagoras' theorem in 2D and 3D situations",
+        "Apply trigonometric ratios (sine, cosine, and tangent) in right-angled triangles in 2D and 3D situations",
+        "Find surface area and volume of composite 3D shapes (cylinders, pyramids, cones, spheres, non-rectangular prisms)",
+        "Resize shapes by a scale factor and relate to perimeter, area, and volume",
+        "Apply transformations to lines and parabolas in the XY plane, relating graph changes to equation changes"
+      ],
+      "teaching_considerations": "Use colour-coded diagrams for 2D/3D right-angled triangles (SOHCAHTOA). Break composite 3D shapes into simpler parts.",
+      "keywords": ["trigonometry", "sin", "cos", "tan", "sohcahtoa", "right-angled", "3d", "pythagoras", "limits of accuracy", "cone", "sphere", "pyramid", "cylinder", "composite", "surface area", "volume", "parabola transformation"],
+      "vocabulary": ["limits of accuracy", "non-rectangular prism"]
+    },
+    {
+      "id": "y11-stat-prob",
+      "year": "Year 11",
+      "phase": "Phase 5",
+      "strand": "Statistics & Probability",
+      "sub_strand": "Statistical inference, PPDAC, and probability experiments",
+      "statements": [
+        "Conduct full PPDAC statistical investigations with random samples, visualisations, and informal inference ('Making the call Year 11')",
+        "Draw lines/curves of best fit with informal prediction intervals",
+        "Plan and conduct probability experiments using two-way tables, tree diagrams, and simulations; evaluate claims critically"
+      ],
+      "teaching_considerations": "Read the data, between the data, beyond the data, and behind the data. Connect two-way tables with conditional and joint probabilities.",
+      "keywords": ["two-way table", "informal inference", "conditional probability", "prediction interval", "ppdac", "taonga", "simulation"],
+      "vocabulary": ["informal inference", "two-way table"]
+    },
+    {
+      "id": "y12-math-alg",
+      "year": "Year 12",
+      "phase": "Phase 5",
+      "strand": "Mathematics",
+      "sub_strand": "Algebra, logarithms, quadratics, coordinate geometry, sequences, and binomial expansion",
+      "statements": [
+        "Manipulate algebraic expressions including algebraic fractions and integer/unit-fraction exponents",
+        "Perform operations on logarithms (base b, common log base 10), apply log rules, and linearise exponential/power data",
+        "Form, solve, and graph quadratic equations and inequalities, including completing the square and using the discriminant",
+        "Form, solve, and graph exponential and logarithmic equations (not base e) and non-linear/linear simultaneous systems",
+        "Use coordinate geometry (distance, midpoint, gradient, parallel/perpendicular lines, equation of a circle)",
+        "Use binomial expansion of (a + b)^n using Pascal's triangle and nCr",
+        "Work with arithmetic, geometric, and recursive sequences and series, including sigma notation"
+      ],
+      "teaching_considerations": "Connect discriminant to number of roots/x-intercepts. Connect logarithms to exponential inverses. Connect coordinate geometry to Pythagoras.",
+      "keywords": ["logarithm", "log", "discriminant", "completing the square", "coordinate geometry", "equation of a circle", "midpoint", "binomial", "pascal", "arithmetic sequence", "geometric sequence", "sigma", "series", "algebraic fraction", "fractional exponent"],
+      "vocabulary": ["binomial", "discriminant", "linearise", "logarithm", "recursive", "series", "sigma notation"]
+    },
+    {
+      "id": "y12-math-trig-calc",
+      "year": "Year 12",
+      "phase": "Phase 5",
+      "strand": "Mathematics",
+      "sub_strand": "Trigonometry, functions, and introductory calculus",
+      "statements": [
+        "Convert between radians and degrees; calculate arc length and sector area",
+        "Use the unit circle, cos^2(theta) + sin^2(theta) = 1, and graphs of sin, cos, and tan",
+        "Develop and use the sine rule, cosine rule, and area formula (1/2)ab sin C",
+        "Identify domain, range, and transform graphs y = Af(x - B) + C for polynomial, power, sqrt, exponential, log, absolute value, and trig functions",
+        "Differentiate polynomial and integer power functions; find gradients, tangents, stationary points, local/absolute extrema, and sketch gradient functions",
+        "Use numerical methods (rectangles) to approximate the area under a curve"
+      ],
+      "teaching_considerations": "Connect secant line gradients to tangents and derivatives. Link key features of f(x) to f'(x).",
+      "keywords": ["radian", "arc length", "sector area", "sine rule", "cosine rule", "unit circle", "domain", "range", "differentiate", "derivative", "gradient function", "tangent line", "stationary point", "turning point", "maximum", "minimum", "extrema", "secant"],
+      "vocabulary": ["absolute or local extrema", "arc", "derivative function", "differentiation", "domain", "range", "period", "radians", "secant line", "stationary point", "tangent line"]
+    },
+    {
+      "id": "y12-stat",
+      "year": "Year 12",
+      "phase": "Phase 5",
+      "strand": "Statistics",
+      "sub_strand": "Risk, informal confidence intervals, simulations, and probability distributions",
+      "statements": [
+        "Calculate and interpret absolute risk and relative risk from two-way tables",
+        "Generate and interpret informal confidence intervals for medians and proportions",
+        "Conduct simulation-based tests for a single proportion",
+        "Use probability trees and two-way tables for joint, marginal, and informal conditional probabilities",
+        "Use normal, binomial, and uniform distributions as models and calculate expected counts"
+      ],
+      "teaching_considerations": "Use visual probability tools and connect confidence intervals to margin of error rules of thumb.",
+      "keywords": ["absolute risk", "relative risk", "confidence interval", "normal distribution", "binomial distribution", "uniform distribution", "expected count", "conditional probability", "margin of error"],
+      "vocabulary": ["absolute or relative risk", "expected counts", "informal inference", "normal distribution", "uniform distribution"]
+    },
+    {
+      "id": "y13-math-alg-complex",
+      "year": "Year 13",
+      "phase": "Phase 5",
+      "strand": "Mathematics",
+      "sub_strand": "Advanced algebra, natural logs, polynomials, complex numbers, and linear programming",
+      "statements": [
+        "Manipulate algebraic expressions involving roots, rationalising denominators, and rational exponents",
+        "Perform operations on logarithms including natural log (base e) and change-of-base rule",
+        "Form, solve, and graph polynomial equations/inequalities including complex roots",
+        "Find optimal solutions using linear programming",
+        "Use parametric equations for curves and circles",
+        "Perform operations on complex numbers in Cartesian, polar (r cis theta), and exponential (r e^(i theta)) forms; use Argand diagrams and De Moivre's/roots"
+      ],
+      "teaching_considerations": "Connect polynomial factor theorem (x - a) to roots. Compare solving complex equations across Cartesian, polar, and exponential forms.",
+      "keywords": ["complex number", "argand", "modulus", "argument", "conjugate", "polar form", "natural log", "ln", "base e", "rationalise", "surd", "polynomial", "parametric", "linear programming", "remainder theorem", "factor theorem"],
+      "vocabulary": ["Argand diagram", "argument", "Cartesian", "polar", "complex root", "conjugate", "modulus", "natural log", "parametric equation", "rationalise"]
+    },
+    {
+      "id": "y13-math-trig-calc",
+      "year": "Year 13",
+      "phase": "Phase 5",
+      "strand": "Mathematics",
+      "sub_strand": "Trigonometric identities, differentiation, integration, and differential equations",
+      "statements": [
+        "Form, solve, and graph sine, cosine, and tangent equations; use trigonometric identities (compound angle, double angle, sum/product)",
+        "Form composite and inverse functions; determine continuity, differentiability, and limits",
+        "Differentiate from first principles; apply product, quotient, and chain rules to rational powers, e^x, ln(x), sin, cos, tan; find tangent/normal lines and second derivatives (concavity, inflection)",
+        "Calculate indefinite and definite integrals (including substitution f(g(x))g'(x), Riemann sums, Fundamental Theorem of Calculus)",
+        "Form and solve simple differential equations with boundary conditions (e.g., population growth, Newton's law of cooling)"
+      ],
+      "teaching_considerations": "Connect kinematics (displacement, velocity, acceleration) and optimisation to derivatives and integrals.",
+      "keywords": ["trigonometric identity", "double angle", "compound angle", "composite function", "inverse function", "continuity", "limit", "first principles", "product rule", "quotient rule", "chain rule", "normal line", "second derivative", "concavity", "point of inflection", "integral", "integrate", "antiderivative", "riemann", "differential equation", "kinematics"],
+      "vocabulary": ["concavity", "continuity", "definite or indefinite integral", "differentiable", "differential equations", "normal line", "piecewise function", "point of inflection", "trigonometric identity"]
+    },
+    {
+      "id": "y13-stat",
+      "year": "Year 13",
+      "phase": "Phase 5",
+      "strand": "Statistics",
+      "sub_strand": "Formal inference, experimental design, modelling, and probability distributions",
+      "statements": [
+        "Design experiments to identify causal relationships and use randomisation tests",
+        "Generate and interpret formal bootstrap confidence intervals for means, medians, proportions, and differences",
+        "Develop and evaluate regression, time-series, and classification models",
+        "Calculate risks and recurrence intervals; use conditioning, partitioning, and Bayes/reversed conditioning",
+        "Select and use Poisson, normal, binomial, and uniform distributions; calculate expected value and standard deviation of discrete random variables"
+      ],
+      "teaching_considerations": "Explain random allocation vs random sampling. Connect Poisson and binomial models to risk situations.",
+      "keywords": ["bootstrap", "randomisation test", "formal confidence interval", "causal", "regression", "time-series", "poisson", "discrete random variable", "expected value", "standard deviation", "recurrence interval", "partitioning", "bayes"],
+      "vocabulary": ["bootstrap", "conditioning", "discrete random variable", "expected value", "formal inference", "margin of error", "Poisson distribution", "randomisation test", "regression", "standard deviation"]
+    }
+  ]
+}

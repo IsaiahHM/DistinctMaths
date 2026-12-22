@@ -1,0 +1,352 @@
+{
+  "curriculum_id": "nsw",
+  "curriculum_name": "AUS – NSW: NESA Mathematics K–10 (2022) — Stages 4 & 5 (Years 7–10)",
+  "short_label": "NSW Syllabus (NESA 2022)",
+  "working_mathematically": "MAO-WM-01: develops understanding and fluency in mathematics through exploring and connecting mathematical concepts, choosing and applying mathematical techniques to solve problems, and communicating their thinking and reasoning coherently and clearly.",
+  "levels": [
+    "Stage 4 (Years 7–8)",
+    "Stage 5 Core (Years 9–10)",
+    "Stage 5 Path (Years 9–10)"
+  ],
+  "pedagogical_principles": {
+    "adjusted_guidance": [
+      "Provide adjustments to teaching, learning and assessment activities that reduce cognitive load while keeping students engaged with their Stage 4 or Stage 5 outcomes.",
+      "Use friendlier numbers, clear direct wording, and remove unnecessary contextual clutter while maintaining the exact NESA outcome skill.",
+      "Where needed, bridge from foundational prior-stage concepts while staying aligned to the target focus area."
+    ],
+    "scaffolded_guidance": [
+      "Give either the key formula directly OR break the question into 2–3 short, plain-English steps.",
+      "Keep language simple and easy for students to read, aligned with NESA Working mathematically processes."
+    ]
+  },
+  "topics": [
+    {
+      "id": "nsw-ma4-int",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Computation with integers (MA4-INT-C-01)",
+      "statements": [
+        "MA4-INT-C-01: Compares, orders and calculates with integers to solve problems (number lines, 4 operations, grouping symbols, order of operations)."
+      ],
+      "teaching_considerations": "Use number lines, directed number sentences, and order of operations with positive and negative integers.",
+      "keywords": ["integer", "negative", "number line", "order of operations", "grouping symbols", "directed number", "add", "subtract", "multiply", "divide"],
+      "vocabulary": ["integer", "directed number", "order of operations"]
+    },
+    {
+      "id": "nsw-ma4-frc",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Fractions, decimals and percentages (MA4-FRC-C-01)",
+      "statements": [
+        "MA4-FRC-C-01: Represents and operates with fractions, decimals and percentages to solve problems (HCF, equivalence, rounding, recurring/terminating decimals, irrational numbers, percentage increase/decrease, GST, profit and loss, unitary method)."
+      ],
+      "teaching_considerations": "Connect fractions, decimals and percentages; use the unitary method and financial applications like GST, profit, and loss.",
+      "keywords": ["fraction", "decimal", "percentage", "hcf", "equivalent", "recurring", "terminating", "rational", "irrational", "gst", "profit", "loss", "percentage increase", "percentage decrease", "unitary"],
+      "vocabulary": ["HCF", "recurring decimal", "rational", "GST"]
+    },
+    {
+      "id": "nsw-ma4-rat",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Ratios and rates (MA4-RAT-C-01)",
+      "statements": [
+        "MA4-RAT-C-01: Solves problems involving ratios and rates, and analyses distance–time graphs (simplifying ratios, dividing in a ratio, best buys, speed from distance–time graphs)."
+      ],
+      "teaching_considerations": "Use the unitary method for ratios, best buys for rates, and straight-line segments on distance–time graphs.",
+      "keywords": ["ratio", "rate", "unitary", "best buy", "distance-time", "distance–time", "speed", "simplify ratio", "divide in ratio"],
+      "vocabulary": ["ratio", "rate", "best buy", "distance–time graph"]
+    },
+    {
+      "id": "nsw-ma4-alg",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Algebraic techniques (MA4-ALG-C-01)",
+      "statements": [
+        "MA4-ALG-C-01: Generalises number properties to operate with algebraic expressions including expansion and factorisation (pronumerals, substitution, like terms, distributive law, HCF factorisation)."
+      ],
+      "teaching_considerations": "Use pronumerals, collect like terms, apply the distributive law to expand grouping symbols, and factorise using the HCF.",
+      "keywords": ["pronumeral", "algebraic expression", "substitute", "like terms", "simplify", "expand", "distributive", "factorise", "grouping symbols"],
+      "vocabulary": ["pronumeral", "like terms", "distributive law", "factorise"]
+    },
+    {
+      "id": "nsw-ma4-ind",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Indices (MA4-IND-C-01)",
+      "statements": [
+        "MA4-IND-C-01: Operates with primes and roots, positive-integer and zero indices involving numerical bases and establishes the relevant index laws."
+      ],
+      "teaching_considerations": "Connect prime factorisation, square/cube roots, and numerical index laws including the zero index.",
+      "keywords": ["index", "indices", "power", "exponent", "prime factor", "square root", "cube root", "zero index", "index law"],
+      "vocabulary": ["base", "index", "prime factor", "zero index"]
+    },
+    {
+      "id": "nsw-ma4-equ",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Equations (MA4-EQU-C-01)",
+      "statements": [
+        "MA4-EQU-C-01: Solves linear equations of up to 2 steps and quadratic equations of the form ax^2 = c, and verifies solutions by substitution."
+      ],
+      "teaching_considerations": "Solve up to 2-step linear equations (including pronumerals on both sides) and verify by substitution.",
+      "keywords": ["solve", "linear equation", "2 step", "pronumeral", "substitution", "verify", "ax^2 = c"],
+      "vocabulary": ["equation", "pronumeral", "solution"]
+    },
+    {
+      "id": "nsw-ma4-lin",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Linear relationships (MA4-LIN-C-01)",
+      "statements": [
+        "MA4-LIN-C-01: Creates and displays number patterns and finds graphical solutions to problems involving linear relationships on the Cartesian plane."
+      ],
+      "teaching_considerations": "Plot points on the Cartesian plane, use tables of values, and find points of intersection of 2 lines.",
+      "keywords": ["cartesian plane", "coordinates", "table of values", "number pattern", "linear graph", "point of intersection"],
+      "vocabulary": ["Cartesian plane", "coordinates", "table of values"]
+    },
+    {
+      "id": "nsw-ma4-len",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Length (MA4-LEN-C-01)",
+      "statements": [
+        "MA4-LEN-C-01: Applies knowledge of the perimeter of plane shapes and the circumference of circles (and arc length/sectors) to solve problems."
+      ],
+      "teaching_considerations": "Use C = πd = 2πr, arc length l = (θ/360) × 2πr, and perimeters of composite figures.",
+      "keywords": ["perimeter", "circumference", "circle", "diameter", "radius", "arc length", "sector", "semicircle", "quadrant"],
+      "vocabulary": ["perimeter", "circumference", "arc", "sector"]
+    },
+    {
+      "id": "nsw-ma4-pyt",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Right-angled triangles — Pythagoras' theorem (MA4-PYT-C-01)",
+      "statements": [
+        "MA4-PYT-C-01: Applies Pythagoras' theorem to solve problems in various contexts (finding unknown sides, converse, Pythagorean triads)."
+      ],
+      "teaching_considerations": "Identify the hypotenuse opposite the right angle and apply a² + b² = c² in exact or decimal form.",
+      "keywords": ["pythagoras", "hypotenuse", "right-angled triangle", "pythagorean triad", "shorter side"],
+      "vocabulary": ["hypotenuse", "Pythagoras' theorem", "Pythagorean triad"]
+    },
+    {
+      "id": "nsw-ma4-are",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Area (MA4-ARE-C-01)",
+      "statements": [
+        "MA4-ARE-C-01: Applies knowledge of area and composite area involving triangles, quadrilaterals (parallelograms, trapeziums, rhombuses, kites) and circles/sectors to solve problems."
+      ],
+      "teaching_considerations": "Use area formulas A = lb, A = 1/2 bh, A = πr², A = (h/2)(a + b), A = 1/2 xy, and metric area conversions.",
+      "keywords": ["area", "composite area", "triangle", "parallelogram", "trapezium", "rhombus", "kite", "circle area", "sector", "hectare"],
+      "vocabulary": ["area", "composite figure", "perpendicular height", "trapezium"]
+    },
+    {
+      "id": "nsw-ma4-vol",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Volume (MA4-VOL-C-01)",
+      "statements": [
+        "MA4-VOL-C-01: Applies knowledge of volume and capacity to solve problems involving right prisms (V = Ah) and cylinders (V = πr²h)."
+      ],
+      "teaching_considerations": "Connect uniform cross-section area to prism volume V = Ah, cylinder volume V = πr²h, and capacity conversions (1 cm³ = 1 mL, 1 m³ = 1000 L).",
+      "keywords": ["volume", "capacity", "prism", "cylinder", "cross-section", "litres", "kilolitre", "ml"],
+      "vocabulary": ["cross-section", "prism", "cylinder", "capacity"]
+    },
+    {
+      "id": "nsw-ma4-ang-geo",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Angle relationships & Properties of geometrical figures (MA4-ANG-C-01, MA4-GEO-C-01)",
+      "statements": [
+        "MA4-ANG-C-01: Applies angle relationships (complementary, supplementary, vertically opposite, parallel lines and transversals) to solve problems.",
+        "MA4-GEO-C-01: Identifies and applies the properties of triangles (angle sum 180°, exterior angle) and quadrilaterals (angle sum 360°) to solve problems."
+      ],
+      "teaching_considerations": "Give geometric reasons using alternate, corresponding, co-interior angles, and triangle/quadrilateral properties.",
+      "keywords": ["angle", "complementary", "supplementary", "vertically opposite", "parallel", "transversal", "alternate", "co-interior", "corresponding", "isosceles", "equilateral", "quadrilateral"],
+      "vocabulary": ["transversal", "complementary", "supplementary", "alternate angles"]
+    },
+    {
+      "id": "nsw-ma4-dat-pro",
+      "year": "Stage 4 (Years 7–8)",
+      "phase": "Stage 4 Core",
+      "strand": "Statistics and probability",
+      "sub_strand": "Data classification, Data analysis & Probability (MA4-DAT-C-01, MA4-DAT-C-02, MA4-PRO-C-01)",
+      "statements": [
+        "MA4-DAT-C-01 & MA4-DAT-C-02: Classifies/displays data (histograms, dot plots, stem-and-leaf) and analyses mean, median, mode, range, outliers, and skewness.",
+        "MA4-PRO-C-01: Solves problems involving probabilities of simple chance experiments, relative frequency, and complementary events."
+      ],
+      "teaching_considerations": "Distinguish numerical/categorical data, calculate mean/median/mode/range, and use P(event) and complementary events.",
+      "keywords": ["mean", "median", "mode", "range", "outlier", "skewed", "histogram", "stem-and-leaf", "dot plot", "census", "sample", "probability", "sample space", "complementary", "relative frequency"],
+      "vocabulary": ["mean", "median", "mode", "outlier", "complementary event"]
+    },
+    {
+      "id": "nsw-ma5-fin",
+      "year": "Stage 5 Core (Years 9–10)",
+      "phase": "Stage 5 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Financial mathematics A & B (MA5-FIN-C-01, MA5-FIN-C-02)",
+      "statements": [
+        "MA5-FIN-C-01: Solves financial problems involving simple interest (I = Prn), earning money (wages, overtime, commission, leave loading, PAYG tax) and spending money.",
+        "MA5-FIN-C-02: Solves financial problems involving compound interest (FV = PV(1 + r)^n) and depreciation (S = V0(1 - r)^n)."
+      ],
+      "teaching_considerations": "Use I = Prn, FV = PV(1 + r)^n, and S = V0(1 - r)^n; compare simple and compound interest in practical contexts.",
+      "keywords": ["simple interest", "compound interest", "depreciation", "salvage value", "wages", "overtime", "commission", "leave loading", "taxable income", "payg", "net earnings", "future value"],
+      "vocabulary": ["simple interest", "compound interest", "depreciation", "principal"]
+    },
+    {
+      "id": "nsw-ma5-alg-ind-equ",
+      "year": "Stage 5 Core (Years 9–10)",
+      "phase": "Stage 5 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Algebraic techniques A, Indices A & Equations A (MA5-ALG-C-01, MA5-IND-C-01, MA5-EQU-C-01)",
+      "statements": [
+        "MA5-ALG-C-01: Simplifies algebraic fractions with numerical denominators and expands algebraic expressions including binomial products.",
+        "MA5-IND-C-01: Simplifies algebraic expressions involving positive-integer and zero indices, and establishes negative indices for numerical bases.",
+        "MA5-EQU-C-01: Solves linear equations of up to 3 steps, limited to one algebraic fraction, including grouping symbols and word problems."
+      ],
+      "teaching_considerations": "Expand binomial products using distributive law or area rectangles; solve up to 3-step linear equations.",
+      "keywords": ["expand", "binomial product", "algebraic fraction", "index law", "negative index", "zero index", "linear equation", "3 steps", "solve", "grouping symbols"],
+      "vocabulary": ["binomial product", "algebraic fraction", "negative index"]
+    },
+    {
+      "id": "nsw-ma5-lin-nli",
+      "year": "Stage 5 Core (Years 9–10)",
+      "phase": "Stage 5 Core",
+      "strand": "Number and algebra",
+      "sub_strand": "Linear & Non-linear relationships A & B (MA5-LIN-C-01/02, MA5-NLI-C-01/02)",
+      "statements": [
+        "MA5-LIN-C-01 & MA5-LIN-C-02: Determines midpoint, gradient (m = rise/run) and distance; graphs and interprets y = mx + c including parallel and perpendicular lines (m1 × m2 = -1).",
+        "MA5-NLI-C-01 & MA5-NLI-C-02: Identifies and compares features of parabolas (y = kx^2, y = kx^2 + c: vertex, axis of symmetry, concavity) and exponential curves (y = a^x: asymptote)."
+      ],
+      "teaching_considerations": "Connect y = mx + c to gradient and y-intercept; identify vertex, intercepts, axis of symmetry, and concavity of parabolas.",
+      "keywords": ["gradient", "midpoint", "distance", "y = mx + c", "y-intercept", "parallel", "perpendicular", "parabola", "vertex", "axis of symmetry", "concavity", "exponential", "asymptote"],
+      "vocabulary": ["gradient", "midpoint", "parabola", "vertex", "asymptote"]
+    },
+    {
+      "id": "nsw-ma5-mag",
+      "year": "Stage 5 Core (Years 9–10)",
+      "phase": "Stage 5 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Numbers of any magnitude (MA5-MAG-C-01)",
+      "statements": [
+        "MA5-MAG-C-01: Solves measurement problems by using scientific notation, prefixes, significant figures, absolute error (1/2 × precision) and percentage error."
+      ],
+      "teaching_considerations": "Use scientific notation, significant figures, absolute error = 1/2 × precision, and percentage error = (absolute error / measurement) × 100%.",
+      "keywords": ["scientific notation", "significant figures", "absolute error", "percentage error", "precision", "prefix", "micro", "nano", "mega", "giga"],
+      "vocabulary": ["scientific notation", "significant figures", "absolute error", "percentage error"]
+    },
+    {
+      "id": "nsw-ma5-trg",
+      "year": "Stage 5 Core (Years 9–10)",
+      "phase": "Stage 5 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Trigonometry A & B (MA5-TRG-C-01, MA5-TRG-C-02)",
+      "statements": [
+        "MA5-TRG-C-01: Applies trigonometric ratios (sin θ, cos θ, tan θ) to find unknown sides and angles (including degrees and minutes) in right-angled triangles.",
+        "MA5-TRG-C-02: Applies trigonometry to solve problems involving angles of elevation and depression, true bearings and compass bearings."
+      ],
+      "teaching_considerations": "Label Opposite, Adjacent, Hypotenuse; apply SOHCAHTOA to elevation, depression, and true/compass bearings.",
+      "keywords": ["trigonometry", "sin", "cos", "tan", "sohcahtoa", "angle of elevation", "angle of depression", "true bearing", "compass bearing", "degrees and minutes", "right-angled"],
+      "vocabulary": ["sine", "cosine", "tangent", "angle of elevation", "true bearing"]
+    },
+    {
+      "id": "nsw-ma5-are-vol-geo",
+      "year": "Stage 5 Core (Years 9–10)",
+      "phase": "Stage 5 Core",
+      "strand": "Measurement and space",
+      "sub_strand": "Surface area A, Volume A & Similar figures A (MA5-ARE-C-01, MA5-VOL-C-01, MA5-GEO-C-01)",
+      "statements": [
+        "MA5-ARE-C-01: Solves problems involving surface area of right prisms, closed cylinders (A = 2πr² + 2πrh) and composite shapes/solids.",
+        "MA5-VOL-C-01: Solves problems involving volume of composite solids consisting of right prisms and cylinders.",
+        "MA5-GEO-C-01: Identifies and applies properties of similar figures, scale factors and scale drawings."
+      ],
+      "teaching_considerations": "Use cylinder surface area A = 2πr² + 2πrh, dissect composite solids into prisms/cylinders, and use proportional scale factors.",
+      "keywords": ["surface area", "cylinder", "prism", "composite solid", "volume", "similar", "scale factor", "scale drawing", "net"],
+      "vocabulary": ["surface area", "composite solid", "similar figures", "scale factor"]
+    },
+    {
+      "id": "nsw-ma5-dat-pro",
+      "year": "Stage 5 Core (Years 9–10)",
+      "phase": "Stage 5 Core",
+      "strand": "Statistics and probability",
+      "sub_strand": "Data analysis A & B, Probability A (MA5-DAT-C-01/02, MA5-PRO-C-01)",
+      "statements": [
+        "MA5-DAT-C-01 & MA5-DAT-C-02: Compares datasets using standard deviation, 5-number summary, IQR, parallel box plots; displays/interprets bivariate scatter plots and line of best fit (interpolation/extrapolation).",
+        "MA5-PRO-C-01: Solves problems involving multistage chance experiments (independent & dependent events, with/without replacement) and simulations."
+      ],
+      "teaching_considerations": "Compare parallel box plots using IQR/median; describe scatter plot form, strength, direction; use P(A and B) = P(A) × P(B).",
+      "keywords": ["standard deviation", "quartiles", "iqr", "interquartile", "5-number summary", "box plot", "parallel box plot", "bivariate", "scatter plot", "line of best fit", "interpolation", "extrapolation", "multistage", "independent", "dependent", "replacement"],
+      "vocabulary": ["standard deviation", "IQR", "box plot", "bivariate", "interpolation"]
+    },
+    {
+      "id": "nsw-ma5-path-alg",
+      "year": "Stage 5 Path (Years 9–10)",
+      "phase": "Stage 5 Path",
+      "strand": "Number and algebra (Path)",
+      "sub_strand": "Further algebra, Indices B/C, Equations B/C, Polynomials & Logarithms (MA5-ALG/IND/EQU/POL/LOG-P)",
+      "statements": [
+        "MA5-ALG-P-01/02 & MA5-IND-P-01/02: Operates with algebraic fractions, special products, monic/non-monic quadratics, negative/fractional indices and surds (including rationalising denominators).",
+        "MA5-EQU-P-01/02: Solves monic/non-monic quadratic equations (factorising, completing the square, quadratic formula), cubic equations ax^3 = k, linear inequalities, literal equations, and simultaneous equations.",
+        "MA5-POL-P-01 & MA5-LOG-P-01: Operates with polynomials (factor & remainder theorems) and applies laws of logarithms."
+      ],
+      "teaching_considerations": "Use quadratic formula x = (-b ± √(b² - 4ac)) / (2a), surd laws, simultaneous substitution/elimination, factor theorem, and log laws.",
+      "keywords": ["quadratic", "monic", "non-monic", "completing the square", "quadratic formula", "simultaneous equations", "inequality", "surd", "rationalise", "fractional index", "polynomial", "remainder theorem", "factor theorem", "logarithm", "log", "change the subject"],
+      "vocabulary": ["surd", "monic quadratic", "quadratic formula", "simultaneous equations", "logarithm"]
+    },
+    {
+      "id": "nsw-ma5-path-func",
+      "year": "Stage 5 Path (Years 9–10)",
+      "phase": "Stage 5 Path",
+      "strand": "Number and algebra (Path)",
+      "sub_strand": "Variation, Coordinate geometry C, Non-linear C & Functions (MA5-RAT/LIN/NLI/FNC-P)",
+      "statements": [
+        "MA5-RAT-P-01/02: Solves direct (y = kx) and inverse (y = k/x) variation problems and analyses variable rates of change.",
+        "MA5-LIN-P-01 & MA5-NLI-P-01 & MA5-FNC-P-01: Applies midpoint/gradient/distance formulas, point-gradient form, transformations of parabolas/hyperbolas/circles ((x-a)^2 + (y-b)^2 = r^2), function notation f(x), domain and range."
+      ],
+      "teaching_considerations": "Connect coordinate geometry formulas, circle equations, hyperbolas y = k/x, and function domain/range.",
+      "keywords": ["direct variation", "inverse variation", "proportional", "point-gradient", "general form", "hyperbola", "equation of a circle", "function notation", "domain", "range", "vertical line test", "rate of change"],
+      "vocabulary": ["direct variation", "inverse variation", "hyperbola", "domain", "range"]
+    },
+    {
+      "id": "nsw-ma5-path-geo-trg",
+      "year": "Stage 5 Path (Years 9–10)",
+      "phase": "Stage 5 Path",
+      "strand": "Measurement and space (Path)",
+      "sub_strand": "Trigonometry C/D, Surface Area/Volume B, Proofs, Circle geometry & Networks (MA5-TRG/ARE/VOL/GEO/CIR/NET-P)",
+      "statements": [
+        "MA5-TRG-P-01/02: Solves 3D Pythagoras/trigonometry, applies sine rule, cosine rule, area rule (1/2 ab sin C), unit circle, exact values (30°, 45°, 60°) and trig equations.",
+        "MA5-ARE-P-01 & MA5-VOL-P-01: Finds surface area and volume of pyramids, cones (A = πrl, V = 1/3 Ah) and spheres (A = 4πr², V = 4/3 πr³).",
+        "MA5-GEO-P-01/02, MA5-CIR-P-01 & MA5-NET-P-01: Congruence/similarity proofs (SSS, SAS, AAS, RHS), circle theorems, and networks (planar graphs, Euler's formula v - e + f = 2, Eulerian trails/circuits)."
+      ],
+      "teaching_considerations": "Use sine/cosine rules for non-right triangles, pyramid/cone/sphere formulas, triangle congruence tests, and Euler's formula v - e + f = 2.",
+      "keywords": ["sine rule", "cosine rule", "3d", "unit circle", "exact value", "pyramid", "cone", "sphere", "slant height", "congruent", "sss", "sas", "aas", "rhs", "proof", "circle theorem", "chord", "tangent", "network", "planar", "euler", "eulerian"],
+      "vocabulary": ["sine rule", "cosine rule", "congruent", "planar graph", "Eulerian trail"]
+    },
+    {
+      "id": "nsw-ma5-path-stat-pro",
+      "year": "Stage 5 Path (Years 9–10)",
+      "phase": "Stage 5 Path",
+      "strand": "Statistics and probability (Path)",
+      "sub_strand": "Data analysis C & Probability B (MA5-DAT-P-01, MA5-PRO-P-01)",
+      "statements": [
+        "MA5-DAT-P-01: Plans, conducts and reviews a statistical inquiry and critically reviews surveys, polls and media reports for bias.",
+        "MA5-PRO-P-01: Solves problems involving Venn diagrams, set notation (A ∩ B, A ∪ B), 2-way tables, mutually exclusive events and conditional probability ('given', 'if...then')."
+      ],
+      "teaching_considerations": "Use Venn diagrams, 2-way tables, and conditional probability language ('given') with restricted sample spaces.",
+      "keywords": ["venn diagram", "two-way table", "2-way table", "conditional probability", "given", "mutually exclusive", "intersection", "union", "statistical inquiry", "bias", "survey"],
+      "vocabulary": ["Venn diagram", "conditional probability", "mutually exclusive"]
+    }
+  ]
+}
