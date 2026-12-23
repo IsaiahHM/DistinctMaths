@@ -34,8 +34,6 @@ const state = {
   activeView: "editor",
   curriculum: localStorage.getItem("md_curriculum") || "nz",
   syllabusTopics: [],
-  apiKey: localStorage.getItem("tm_gemini_api_key") || "",
-  model: localStorage.getItem("tm_gemini_model") || "gemini-2.5-flash",
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -44,7 +42,6 @@ const $$ = (sel) => Array.from(document.querySelectorAll(sel));
 function init() {
   applyCurriculumUI();
   bindCurriculumEvents();
-  updateEnginePill();
   bindUploadEvents();
   bindWorkspaceEvents();
   bindModalEvents();
@@ -123,20 +120,6 @@ function applyCurriculumUI() {
         .filter((l) => l.value !== "Auto")
         .map((l) => `<option value="${escapeHtml(l.value)}">${escapeHtml(l.value)}</option>`)
         .join("");
-  }
-}
-
-function updateEnginePill() {
-  const pill = $("#engineStatusPill");
-  const notice = $("#offlineNoticeBanner");
-  if (state.apiKey) {
-    pill.textContent = `Engine: Gemini (${state.model})`;
-    pill.className = "pill pill-teal";
-    if (notice) notice.classList.add("hidden");
-  } else {
-    pill.textContent = "Engine: Built-in Offline";
-    pill.className = "pill pill-muted";
-    if (notice && state.doc) notice.classList.remove("hidden");
   }
 }
 
@@ -227,8 +210,6 @@ function bindUploadEvents() {
           body: JSON.stringify({
             sample_id: sampleId,
             curriculum: state.curriculum,
-            api_key: state.apiKey,
-            model: state.model,
           }),
         });
         const data = await resp.json();
@@ -274,8 +255,6 @@ async function submitUpload(payload) {
         ...payload,
         curriculum: state.curriculum,
         preferred_year: $("#yearSelect").value,
-        api_key: state.apiKey,
-        model: state.model,
       }),
     });
     const data = await resp.json();
@@ -315,11 +294,6 @@ function loadDocumentIntoWorkspace(data) {
     warn.classList.remove("hidden");
   } else {
     warn.classList.add("hidden");
-  }
-
-  const notice = $("#offlineNoticeBanner");
-  if (notice) {
-    notice.classList.toggle("hidden", Boolean(state.apiKey));
   }
 
   renderQuestionNavBar();
@@ -643,8 +617,6 @@ async function saveOriginalQuestion(idx, newOriginalText, card) {
         new_original_text: newOriginalText,
         curriculum: state.curriculum,
         preferred_year: state.doc.preferred_year || $("#yearSelect").value,
-        api_key: state.apiKey,
-        model: state.model,
       }),
     });
     const updated = await resp.json();
@@ -694,8 +666,6 @@ async function updateQuestionDifficulty(idx, targetDiff) {
         question: q,
         target_difficulty: targetDiff,
         curriculum: state.curriculum,
-        api_key: state.apiKey,
-        model: state.model,
       }),
     });
     const updated = await resp.json();
@@ -847,16 +817,6 @@ async function downloadVersion(versionType, btn) {
 }
 
 function bindModalEvents() {
-  const openSettings = () => {
-    $("#apiKeyInput").value = state.apiKey;
-    $("#modelSelect").value = state.model;
-    $("#keyTestResult").classList.add("hidden");
-    $("#settingsModal").classList.remove("hidden");
-  };
-  $("#openSettingsBtn").addEventListener("click", openSettings);
-  const offlineBtn = $("#offlineOpenSettingsBtn");
-  if (offlineBtn) offlineBtn.addEventListener("click", openSettings);
-
   $("#openSyllabusBtn").addEventListener("click", () => {
     $("#syllabusModal").classList.remove("hidden");
     renderSyllabusList();
@@ -870,42 +830,6 @@ function bindModalEvents() {
 
   $$(".modal-backdrop").forEach((bg) => {
     bg.addEventListener("click", () => bg.parentElement.classList.add("hidden"));
-  });
-
-  $("#saveSettingsBtn").addEventListener("click", () => {
-    state.apiKey = $("#apiKeyInput").value.trim();
-    state.model = $("#modelSelect").value;
-    localStorage.setItem("tm_gemini_api_key", state.apiKey);
-    localStorage.setItem("tm_gemini_model", state.model);
-    updateEnginePill();
-    $("#settingsModal").classList.add("hidden");
-  });
-
-  $("#testKeyBtn").addEventListener("click", async () => {
-    const key = $("#apiKeyInput").value.trim();
-    const model = $("#modelSelect").value;
-    const resEl = $("#keyTestResult");
-    resEl.className = "alert alert-warn";
-    resEl.textContent = "Testing connection to Gemini API...";
-    resEl.classList.remove("hidden");
-    try {
-      const resp = await fetch("/api/test-key", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ api_key: key, model }),
-      });
-      const data = await resp.json();
-      if (data.ok) {
-        resEl.className = "alert alert-ok";
-        resEl.textContent = data.message;
-      } else {
-        resEl.className = "alert alert-error";
-        resEl.textContent = `Connection failed: ${data.error}`;
-      }
-    } catch (err) {
-      resEl.className = "alert alert-error";
-      resEl.textContent = `Connection error: ${err.message}`;
-    }
   });
 
   $("#syllabusYearFilter").addEventListener("change", renderSyllabusList);

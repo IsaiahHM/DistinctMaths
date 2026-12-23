@@ -1029,8 +1029,8 @@ export default {
 
     let body = {};
     try { body = await request.json(); } catch { return jsonResp({ error: "Invalid JSON body" }, 400); }
-    const apiKey = (body.api_key || env.GEMINI_API_KEY || "").trim();
-    const model = body.model || "gemini-2.5-flash";
+    const apiKey = (env.GEMINI_API_KEY || "").trim();
+    const model = env.GEMINI_MODEL || "gemini-2.5-flash";
 
     try {
       if (path === "/api/upload") {
@@ -1129,16 +1129,6 @@ Return JSON: {"custom_text":"...","scaffold":{"mode":"formula or steps","formula
             "Content-Disposition": `attachment; filename="${base}_${body.version_type || "adjusted"}.docx"`,
           },
         });
-      }
-
-      if (path === "/api/test-key") {
-        if (!body.api_key) return jsonResp({ ok: false, error: "Please enter a Gemini API key first." });
-        try {
-          const r = await callGeminiJson(body.api_key.trim(), 'Return ONLY JSON: {"status":"connected"}', model);
-          return jsonResp({ ok: true, message: `Connected to Gemini (${model})!`, result: r });
-        } catch (err) {
-          return jsonResp({ ok: false, error: err.message });
-        }
       }
 
       return jsonResp({ error: `Unknown endpoint: ${path}` }, 404);
