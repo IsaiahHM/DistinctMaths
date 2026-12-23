@@ -17,12 +17,22 @@ def read_text(path: str) -> str:
         return f.read()
 
 
+def read_b64(path: str) -> str:
+    with open(path, "rb") as f:
+        return base64.b64encode(f.read()).decode("ascii")
+
+
 def main() -> None:
     payload = {
         "assets": {
             "index.html": read_text(os.path.join(STATIC_DIR, "index.html")),
             "styles.css": read_text(os.path.join(STATIC_DIR, "styles.css")),
             "app.js": read_text(os.path.join(STATIC_DIR, "app.js")),
+            "favicon.svg": read_text(os.path.join(STATIC_DIR, "favicon.svg")),
+        },
+        "binary_assets": {
+            "favicon.png": read_b64(os.path.join(STATIC_DIR, "favicon.png")),
+            "og-image.jpg": read_b64(os.path.join(STATIC_DIR, "og-image.jpg")),
         },
         "syllabuses": {
             "nz": json.loads(read_text(os.path.join(DATA_DIR, "te_mataiaho_syllabus.json"))),

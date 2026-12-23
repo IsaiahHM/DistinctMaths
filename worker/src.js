@@ -9,6 +9,7 @@ import { BUNDLE_GZIP_B64 } from "./bundle_data.js";
 
 let _bundlePromise = null;
 let ASSETS = {};
+let BINARY_ASSETS = {};
 let SYLLABUSES = {};
 
 async function ensureBundleLoaded() {
@@ -22,6 +23,7 @@ async function ensureBundleLoaded() {
     const text = await new Response(ds.readable).text();
     const parsed = JSON.parse(text);
     ASSETS = parsed.assets;
+    BINARY_ASSETS = parsed.binary_assets || {};
     SYLLABUSES = parsed.syllabuses;
   })();
   return _bundlePromise;
@@ -1021,6 +1023,15 @@ export default {
       }
       if (path === "/app.js") {
         return new Response(ASSETS["app.js"], { headers: { "Content-Type": "application/javascript; charset=utf-8" } });
+      }
+      if (path === "/favicon.svg") {
+        return new Response(ASSETS["favicon.svg"], { headers: { "Content-Type": "image/svg+xml", "Cache-Control": "public, max-age=86400" } });
+      }
+      if (path === "/favicon.png" || path === "/favicon.ico") {
+        return new Response(base64ToBytes(BINARY_ASSETS["favicon.png"]), { headers: { "Content-Type": "image/png", "Cache-Control": "public, max-age=86400" } });
+      }
+      if (path === "/og-image.jpg") {
+        return new Response(base64ToBytes(BINARY_ASSETS["og-image.jpg"]), { headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=86400" } });
       }
       return new Response("Not Found", { status: 404 });
     }
